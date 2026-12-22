@@ -8,9 +8,8 @@ The objective is to identify demand patterns and help improve bicycle availabili
 
 ## Kaggle Resources
 
-Both the dataset and the complete notebook are available on Kaggle:
-
-[**View Dataset & Notebook on Kaggle**](https://www.kaggle.com/code/mohamedislam25/bike-demand-forecasting)
+- **Dataset:** [Divvy Bike Trips Dataset (2014–2016)](https://www.kaggle.com/datasets/mohamedislam25/divvy-12014-62016)
+- **Notebook:** [Bike Demand Forecasting](https://www.kaggle.com/code/mohamedislam25/bike-demand-forecasting)
 
 ## Technologies
 
